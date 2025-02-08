@@ -1,5 +1,4 @@
-Welcome to the CN wiki!
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html>
 <head>
   <title>CV Dashboard</title>
@@ -8,11 +7,11 @@ Welcome to the CN wiki!
 <body>
   <!-- Header -->
   <header>
-    <h1>John Doe</h1>
+    <h1>MohamedHaashi</h1>
     <p>Data Scientist | Full-Stack Developer</p>
     <div class="social-links">
       <a href="https://linkedin.com/in/johndoe">LinkedIn</a>
-      <a href="https://github.com/johndoe">GitHub</a>
+      <a href="https://github.com/mdhashi/CN/blob/main/updated CV.PDF">GitHub</a>
     </div>
   </header>
 
@@ -34,8 +33,7 @@ Welcome to the CN wiki!
       </div>
     </div>
   </section>
-
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/mdhashi/CN@main/Charts.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
